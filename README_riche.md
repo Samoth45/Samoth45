@@ -30,19 +30,19 @@
 <!-- Grilles d'icônes (skillicons.dev) -->
 **Langages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,python,java&theme=dark" alt="TypeScript, JavaScript, HTML, CSS, Python, Java">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Java">
 
 **Frameworks**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,vite,tailwind,vitest,nodejs,nuxtjs,django&theme=dark" alt="React, Next.js, NestJS, Vite, Tailwind CSS, Vitest, Node.js, Nuxt, Django">
+<img src="https://skillicons.dev/icons?i=react,nextjs,nuxtjs,tailwind,vite,vitest,nodejs,nestjs,django&theme=dark" alt="React, Next.js, Nuxt, Tailwind CSS, Vite, Vitest, Node.js, NestJS, Django">
 
 **DevOps & Cloud**
 
-<img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,github,gitlab&theme=dark" alt="Docker, GitHub Actions, Vercel, Git, GitHub, GitLab">
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,docker,vercel&theme=dark" alt="Git, GitHub, GitLab, GitHub Actions, Docker, Vercel">
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=postgres,supabase,redis,mysql,mongodb&theme=dark" alt="PostgreSQL, Supabase, Redis, MySQL, MongoDB">
+<img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, Supabase, MySQL, MongoDB, Redis">
 
 </div>
 
