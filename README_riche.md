@@ -27,14 +27,22 @@
 
 <div align="center">
 
-**Au quotidien**
+<!-- Grilles d'icônes (skillicons.dev) -->
+**Langages**
 
-<!-- Grille d'icônes (skillicons.dev) -->
-<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,docker,githubactions,vercel&theme=dark" alt="TypeScript, React, Vite, Tailwind, Docker, GitHub Actions, Vercel">
+<img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" alt="TypeScript, JavaScript, HTML, CSS">
 
-**En cours d'apprentissage**
+**Frameworks**
 
-<img src="https://skillicons.dev/icons?i=nextjs,nestjs,postgres,redis,supabase&theme=dark" alt="Next.js, NestJS, PostgreSQL, Redis, Supabase">
+<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,vite,tailwind,vitest&theme=dark" alt="React, Next.js, NestJS, Vite, Tailwind CSS, Vitest">
+
+**DevOps & Cloud**
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,vercel&theme=dark" alt="Docker, GitHub Actions, Vercel">
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase,redis&theme=dark" alt="PostgreSQL, Supabase, Redis">
 
 </div>
 
