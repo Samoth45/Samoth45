@@ -1,6 +1,8 @@
-## Salut, moi c'est Thomas 👋
+## Développeur fullstack
 
-Étudiant en alternance, basé en France. Sur GitHub, je développe sur mon temps libre des applications **pour mes propres passions** : la montagne et l'anime/manga. Je soigne autant le produit que la façon de le construire : specs, tests, CI/CD et documentation.
+Étudiant en 2ᵉ année de **master Ingénierie du logiciel** à l'université d'Avignon, en alternance comme **chargé de maintenance et développement d'applications** : je maintiens et fais évoluer les applications internes de mon entreprise, de la correction de bugs aux nouvelles fonctionnalités.
+
+Sur mon temps libre, je conçois **de bout en bout** des applications web pour mes passions, **la montagne et l'anime/manga** : interface, API, base de données, CI/CD et déploiement, avec la même rigueur qu'un projet en production (specs, tests et documentation).
 
 ## 🧭 Projets
 
@@ -38,6 +40,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![VBA](https://img.shields.io/badge/VBA-867DB1?style=for-the-badge)
 
 **Frameworks**
 
@@ -75,16 +78,21 @@
 
 ## ⚙️ Ma façon de travailler
 
-- **La spec d'abord** : sur Torii, chaque changement part d'une tâche du backlog et des exigences qu'elle couvre (Spec-Driven Development). Les décisions d'architecture sont consignées dans des ADR.
-- **L'IA comme binôme** : je développe avec [Claude Code](https://claude.com/claude-code), encadré par les specs, les tests et la revue de code.
-- **Livrer proprement** : TypeScript strict, tests, lint, CI/CD (GitHub Actions → Vercel), branches et PR, préversions déployées.
+- **Agilité (Scrum)** : travail par itérations courtes, backlog priorisé, livraisons fréquentes et retours réguliers pour ajuster le cap.
+- **Qualité de code** : typage strict, tests automatisés, lint sans avertissement, intégration et déploiement continus (GitHub Actions → Vercel), branches et pull requests, préversions déployées avant chaque fusion.
 - **Documenter le pourquoi** : choix techniques argumentés et difficultés résolues, [comme dans le README de Cairn](https://github.com/Samoth45/Cairn#choix-techniques).
+- **Autonomie** : en alternance comme sur mes projets, je mène un sujet du besoin à la mise en production : analyse, solution, réalisation, tests et suivi.
+- **Savoir-être** : écoute des utilisateurs pour comprendre leur besoin réel, communication claire sur l'avancement et les difficultés, rigueur et respect des engagements.
+
+### 🤖 Développement assisté par IA
+
+Mes projets personnels sont développés avec [Claude Code](https://claude.com/claude-code), dans un cadre précis :
+
+- **La spec d'abord** (Spec-Driven Development) : sur Torii, chaque changement part d'une tâche du backlog et des exigences qu'elle couvre, et chaque décision d'architecture est consignée dans un ADR.
+- **Une IA encadrée** : specs, tests et revue de code valident chaque contribution. Je reste maître des choix techniques et responsable du code livré.
 
 ## 📫 Me contacter
 
-<!-- À décommenter quand les liens existeront :
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ADRESSE@EXEMPLE.COM)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://URL-DU-PORTFOLIO)
--->
-
-Le plus simple pour l'instant : ouvrir une issue sur l'un de mes projets.
+[![E-mail perso](https://img.shields.io/badge/E--mail_perso-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rabillontoma@gmail.com)
+[![E-mail pro](https://img.shields.io/badge/E--mail_pro-E2001A?style=for-the-badge)](mailto:rabillon.thomas@sfr.fr)
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://URL-DU-PORTFOLIO) -->
