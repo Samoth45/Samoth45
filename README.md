@@ -30,6 +30,12 @@ Sur mon temps libre, je conçois **de bout en bout** des applications web, liés
   </tr>
 </table>
 
+## 🔭 À venir
+
+- 🌐 **Portfolio** : mon site perso, pour présenter mon parcours et mes projets. Technos encore à choisir.
+- 🎮 **Un petit jeu** : un projet plus léger, hors du web, pour explorer d'autres technos.
+<!-- - 🧾 **Gestion de factures** : un outil pour suivre mes factures. -->
+
 ## 🛠️ Stack
 
 **Langages**
