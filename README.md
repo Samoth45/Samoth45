@@ -92,5 +92,6 @@ Mes projets personnels sont développés avec [Claude Code](https://claude.com/c
 ## 📫 Me contacter
 
 [![E-mail perso](https://img.shields.io/badge/E--mail_perso-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rabillontoma@gmail.com)
-[![E-mail pro](https://img.shields.io/badge/E--mail_pro-E2001A?style=for-the-badge)](mailto:rabillon.thomas@sfr.fr)
-<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://URL-DU-PORTFOLIO) -->
+[![E-mail pro](https://img.shields.io/badge/E--mail_pro-1E3A5F?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@thomas-rabillon.fr)
+![Discord : samoth__](https://img.shields.io/badge/Discord-samoth____-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://thomas-rabillon.fr) -->
