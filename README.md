@@ -1,8 +1,8 @@
-## Développeur fullstack
+## Développeur fullstack · Master Ingénierie du logiciel à Avignon, en alternance
 
 Étudiant en 2ᵉ année de **master Ingénierie du logiciel** à l'université d'Avignon, en alternance comme **chargé de maintenance et développement d'applications** : je maintiens et fais évoluer les applications internes de mon entreprise, de la correction de bugs aux nouvelles fonctionnalités.
 
-Sur mon temps libre, je conçois **de bout en bout** des applications web pour mes passions, **la montagne et l'anime/manga** : interface, API, base de données, CI/CD et déploiement, avec la même rigueur qu'un projet en production (specs, tests et documentation).
+Sur mon temps libre, je conçois **de bout en bout** des applications web, liés à mes passions (la montagne, l'anime/manga) ou à mon quotidien. De l'interface au déploiement, en passant par l'API, la base de données et la CI/CD, je les mène avec la même rigueur qu'un projet en production : specs, tests et documentation.
 
 ## 🧭 Projets
 
